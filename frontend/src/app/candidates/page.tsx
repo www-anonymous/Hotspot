@@ -33,10 +33,10 @@ export default function CandidatesPage() {
       <section className="border-t border-[#dde5df] bg-[#18382d] py-16 text-white">
         <div className="container-shell flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#b9d94d]">Early access</p>
+            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#58b96c]">Early access</p>
             <h2 className="mt-3 text-[34px] font-black tracking-[-0.04em]">Interested in joining Hotspot?</h2>
           </div>
-          <Link href="/contact" className="lightning-edge rounded-full bg-[#b9d94d] px-6 py-3.5 text-sm font-black text-[#18382d]">Register interest</Link>
+          <Link href="/contact" className="lightning-edge rounded-full bg-[#58b96c] px-6 py-3.5 text-sm font-black text-[#18382d]">Register interest</Link>
         </div>
       </section>
     </>

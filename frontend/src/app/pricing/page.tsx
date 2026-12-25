@@ -17,7 +17,7 @@ export default function PricingPage() {
             <p className="mt-10 text-[42px] font-black tracking-[-0.05em]">To be announced</p>
           </article>
           <article className="lightning-edge rounded-[28px] bg-[#18382d] p-8 text-white sm:p-10">
-            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#b9d94d]">For employers</p>
+            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#58b96c]">For employers</p>
             <h2 className="mt-5 text-[28px] font-black">Organization access</h2>
             <p className="mt-3 text-sm text-[#c7d3cd]">Planned search, review and contact capabilities.</p>
             <p className="mt-10 text-[42px] font-black tracking-[-0.05em]">To be announced</p>

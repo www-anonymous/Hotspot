@@ -13,7 +13,7 @@ export default function ContactForm() {
   if (sent) {
     return (
       <div className="lightning-edge rounded-[24px] border border-[#dbe3dd] bg-white p-8">
-        <span className="grid h-12 w-12 place-items-center rounded-full bg-[#edf3df] text-xl">✓</span>
+        <span className="grid h-12 w-12 place-items-center rounded-full bg-[#eaf4ec] text-xl">✓</span>
         <h2 className="mt-5 text-[28px] font-black">Thank you.</h2>
         <p className="mt-3 text-sm leading-6 text-[#69766f]">Your interest has been recorded for this prototype. We&apos;ll include backend email delivery when the application services are connected.</p>
       </div>

@@ -16,7 +16,7 @@ export default function PrivacyPage() {
             <li>Explain consent, visibility and retention before sensitive information is submitted.</li>
             <li>Support account correction, retention, deletion and suspension workflows.</li>
           </ul>
-          <p className="mt-8 border-l-2 border-[#b9d94d] pl-5 text-sm leading-7 text-[#69766f]">
+          <p className="mt-8 border-l-2 border-[#58b96c] pl-5 text-sm leading-7 text-[#69766f]">
             This page is not a substitute for legal advice or the final privacy policy. Indian data-protection obligations and applicable requirements must be reviewed before launch.
           </p>
         </article>

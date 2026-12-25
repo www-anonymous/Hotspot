@@ -8,7 +8,7 @@ export default function PageHero({
   description: string;
 }) {
   return (
-    <section className="border-b border-[#dde5df] bg-[#eef1e9]">
+    <section className="border-b border-[#dde5df] bg-[#edf5ef]">
       <div className="container-shell py-16 sm:py-20">
         <p className="eyebrow">{eyebrow}</p>
         <h1 className="mt-5 max-w-[800px] text-[46px] leading-[1] font-black tracking-[-0.052em] sm:text-[64px]">

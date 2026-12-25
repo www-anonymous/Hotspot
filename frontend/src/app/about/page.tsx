@@ -10,7 +10,7 @@ export default function AboutPage() {
       <section className="py-20">
         <div className="container-shell grid gap-10 md:grid-cols-2">
           <div className="lightning-edge rounded-[28px] bg-[#18382d] p-9 text-white">
-            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#b9d94d]">Our focus</p>
+            <p className="text-xs font-black uppercase tracking-[0.13em] text-[#58b96c]">Our focus</p>
             <h2 className="mt-5 text-[32px] font-black leading-tight tracking-[-0.04em]">Build a bridge that respects both sides of hiring.</h2>
           </div>
           <div className="lightning-edge rounded-[28px] border border-[#dbe3dd] bg-white p-9">

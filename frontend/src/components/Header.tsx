@@ -41,7 +41,7 @@ export default function Header() {
 
   useEffect(() => {
     const savedTheme = window.localStorage.getItem("hotspot-theme");
-    document.documentElement.dataset.theme = savedTheme === "day" ? "day" : "night";
+    document.documentElement.dataset.theme = savedTheme === "night" ? "night" : "day";
   }, []);
 
   function toggleTheme() {
@@ -51,7 +51,7 @@ export default function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#dde5df]/80 bg-[#f7f8f3]/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-[#dde5df]/80 bg-[#f8faf8]/95 backdrop-blur">
       <div className="container-shell flex h-[76px] items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5" aria-label="Hotspot home">
           <FlashLogo />
@@ -93,7 +93,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-[#dde5df] bg-[#f7f8f3] px-5 py-5 lg:hidden">
+        <nav className="border-t border-[#dde5df] bg-[#f8faf8] px-5 py-5 lg:hidden">
           <div className="mx-auto flex max-w-[1180px] flex-col gap-1">
             {[...nav, { href: "/contact", label: "Contact" }].map((item) => (
               <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="lightning-edge rounded-xl px-3 py-3 text-[15px] font-bold hover:bg-white">
